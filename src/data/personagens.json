@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nome": "Merili Amnerisath",
+    "origem": "Aethelos",
+    "elemento": "Eol",
+    "titulo": "Suprema-bruxa Apoteótica",
+    "descricao": "A lenda viva que descende direto da Mãe da noite, Iarnbauxs. Merili é a bruxa mais poderosa por sua alma ter vestigios de Iarnbauxs e de sua mãe, Elza, a primeira bruxa.",
+    "status": { "ataque": 75, "defesa": 50, "sinergia": 90 },
+    "imagem": "/sprites/merili_pixel.png",
+    "reacao_assinatura": "Omniversão"
+  },
+  {
+    "id": 2,
+    "nome": "Su'namon Anqtoth",
+    "origem": "Sur'yaal",
+    "elemento": "Flama",
+    "titulo": "Chefe de Guerra Apriori",
+    "descricao": "Líder implacável da infantaria de Apriori e braço direito de Rosalia Droloux. Seu vampirismo dos Nesmrten a torna uma arma viva e serva leal à monarca do sangue.",
+    "status": { "ataque": 95, "defesa": 80, "sinergia": 40 },
+    "imagem": "/sprites/sunamon_pixel.png",
+    "reacao_assinatura": "Sobrecarga de Impacto"
+  },
+  {
+    "id": 3,
+    "nome": "Rosalia Droloux",
+    "origem": "Praetorium",
+    "elemento": "Aqua",
+    "titulo": "A Rainha Vampira",
+    "descricao": "Monarca soberana dos Zveri e Nesmrten, Rosalia é a figura principal à oposição da corrupta igreja Plumarium",
+    "status": { "ataque": 45, "defesa": 60, "sinergia": 95 },
+    "imagem": "/sprites/rosalia_pixel.png",
+    "reacao_assinatura": "Hemomancia"
+  },
+  {
+    "id": 4,
+    "nome": "Balthazar do Nódulo",
+    "origem": "Moroyva",
+    "elemento": "Lux",
+    "titulo": "Erudita Acridae",
+    "descricao": "Uma sábia sentinela que estuda a cristalização dos minerais. Ela canaliza a energia geológica para solidificar fortificações absolutamente inabaláveis.",
+    "status": { "ataque": 60, "defesa": 95, "sinergia": 70 },
+    "imagem": "/sprites/luscina_pixel.png",
+    "reacao_assinatura": "Cristalização Estática"
+  },
+  {
+    "id": 5,
+    "nome": "Arkün Kharewask",
+    "origem": "Jövirefolnr",
+    "elemento": "Crelix",
+    "titulo": "Excelência Crelix",
+    "descricao": "Nascido nas terras gélidas do norte, sua familia foi morta e seu corpo destruído pela antiga Excelência crelix. Arkün foi reanimado por conta de seu furto do Brinco soberano de Evig Kulde, a antiga Excelência Crelix, matando-a e pegando o poder para si mesmo.",
+    "status": { "ataque": 88, "defesa": 50, "sinergia": 78 },
+    "imagem": "/sprites/arkun_pixel.png",
+    "reacao_assinatura": "Zero Absoluto"
+  },
+  {
+    "id": 6,
+    "nome": "Shikyo Kurai",
+    "origem": "Jinsei",
+    "elemento": "Vitae",
+    "titulo": "Deusa Heta-upan",
+    "descricao": "Uma deusa que teceu sua própria dimensão, Shikyo é uma entidade temida e reverenciada por sua capacidade de drenar a força vital de seus inimigos para fortalecer a si mesma.",
+    "status": { "ataque": 92, "defesa": 45, "sinergia": 85 },
+    "imagem": "/sprites/shikyo_pixel.png",
+    "reacao_assinatura": "Domínio das sombras"
+  },
+  {
+    "id": 7,
+    "nome": "Taryn Voss",
+    "origem": "Praetorium",
+    "elemento": "Fulmen",
+    "titulo": "A mão de Praetorium",
+    "descricao": "Sua presença canaliza a luz pura ''abençoada'' por Notza ve'in, gerando uma luta espectral impossivel de se escapar.",
+    "status": { "ataque": 50, "defesa": 75, "sinergia": 98 },
+    "imagem": "/sprites/taryn_pixel.png",
+    "reacao_assinatura": "Prisma de Purificação"
+  },
+  {
+    "id": 8,
+    "nome": "Wu-nyang",
+    "origem": "Lîngyù",
+    "elemento": "Umbra",
+    "titulo": "Mestre das Sombras",
+    "descricao": "Um manipulador astuto que caminha entre as frestas da realidade sombria, usando a escuridão para silenciar e imobilizar seus alvos.",
+    "status": { "ataque": 82, "defesa": 55, "sinergia": 88 },
+    "imagem": "/sprites/wunyang_pixel.png",
+    "reacao_assinatura": "Eclipse Paralisante"
+  },
+  {
+    "id": 9,
+    "nome": "Verasvros Krummakor",
+    "origem": "Py'aporã",
+    "elemento": "Terrae",
+    "titulo": "Mestre Lacrimoso da Perfídia",
+    "descricao": "Guarda real do supremo monarca da nação caída de Fnerhyszostzer, Verasvros foi imortalizado pelo mesmo monarca por sua lealdade inabalável e bravura em batalha. Servindo de benção para que Verasvros não arque com as consequências das falhas de Fnerhyszostzer.",
+    "status": { "ataque": 40, "defesa": 85, "sinergia": 92 },
+    "imagem": "/sprites/verasvros_pixel.png",
+    "reacao_assinatura": "Terremoto"
+  },
+  {
+    "id": 10,
+    "nome": "Lamierre Barrebosch",
+    "origem": "Moroyva",
+    "elemento": "Toxi",
+    "titulo": "Chefe de pesquisa Acridae",
+    "descricao": "Especialista militar no uso de compostos químicos letais e principal pesquisador e financiador do projeto Strolova.",
+    "status": { "ataque": 78, "defesa": 60, "sinergia": 80 },
+    "imagem": "/sprites/lamierre_pixel.png",
+    "reacao_assinatura": "Névoa Corrosiva"
+  },
+  {
+    "id": 11,
+    "nome": "Astrayeang",
+    "origem": "Sui-ryong",
+    "elemento": "Vis",
+    "titulo": "Primeira sábia de Hwa",
+    "descricao": "Uma cientista mística que manipula a pura energia cinética e forças magnéticas para atrair ou repelir ameaças no campo de batalha.",
+    "status": { "ataque": 85, "defesa": 65, "sinergia": 85 },
+    "imagem": "/sprites/astrayeang_pixel.png",
+    "reacao_assinatura": "Colapso Magnético"
+  },
+  {
+    "id": 12,
+    "nome": "Lyydnon Zosstrheaeym",
+    "origem": "Fnerhyszostzer",
+    "elemento": "Inzurvitus",
+    "titulo": "Pavor onírico renascido dos desolados",
+    "descricao": "O único ser capaz de quebrar a sintaxe de Gionyyl. Sua herança genética e alto comando de uma nação forjada tornaram Lyydnon uma ameaça catastrófica para toda Praetorium, e, em certo nível, para o mundo inteiro.",
+    "status": { "ataque": 100, "defesa": 100, "sinergia": 100 },
+    "imagem": "/sprites/lyydnon_pixel.png",
+    "reacao_assinatura": "Fratura da Realidade"
+  }
+]
